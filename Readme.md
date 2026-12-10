@@ -46,3 +46,9 @@ Para ejecutar este proyecto en tu máquina local, necesitas tener instalado:
    twilio.account_sid=tu_account_sid
    twilio.auth_token=tu_auth_token
    twilio.from_number=whatsapp:+14155238886
+
+
+
+
+   <img width="1916" height="938" alt="Captura de pantalla 2026-12-10 140428" src="https://github.com/user-attachments/assets/e6d07270-6181-4bcb-877c-0f04e78172d9" />
+
